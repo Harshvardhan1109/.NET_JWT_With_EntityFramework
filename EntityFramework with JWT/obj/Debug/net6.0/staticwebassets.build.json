@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Q4jU2ESWtnvb226jmJBaazaW6U9VoRm0G/Bb7SBCPE4=",
+  "Source": "EntityFramework with JWT",
+  "BasePath": "_content/EntityFramework with JWT",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
